@@ -1,0 +1,2 @@
+sap.ui.define(["sap/fe/test/JourneyRunner","demoappapi/redemptions/test/integration/pages/RedemptionsList","demoappapi/redemptions/test/integration/pages/RedemptionsObjectPage"],function(e,t,p){"use strict";var i=new e({launchUrl:sap.ui.require.toUrl("demoappapi/redemptions")+"/test/flpSandbox.html#demoappapiredemptions-tile",pages:{onTheRedemptionsList:t,onTheRedemptionsObjectPage:p},async:true});return i});
+//# sourceMappingURL=JourneyRunner.js.map

@@ -1,0 +1,5 @@
+{
+  "ProjectOverviewURL": "https://30e0be0dtrial.launchpad.cfapps.us10.hana.ondemand.com/lcapDemoAppAPI.DemoAppAPILaunchpad-1.0.0/",
+  "DeployedUTCTime": "2026-01-14T16:03:40.942Z",
+  "ApplicationLogURL": "https://logs.cf.us10-001.hana.ondemand.com/app/dashboards#/view/Overview?_g=(filters:!((query:(match_phrase:(component_name:DemoAppAPI-srv)))))"
+}

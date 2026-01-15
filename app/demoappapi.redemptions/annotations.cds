@@ -1,0 +1,1 @@
+using demoAppAPISrv as service from '../../srv/service';

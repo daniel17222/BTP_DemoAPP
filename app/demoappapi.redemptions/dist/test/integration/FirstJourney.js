@@ -1,0 +1,2 @@
+sap.ui.define(["sap/ui/test/opaQunit","./pages/JourneyRunner"],function(e,i){"use strict";function n(){QUnit.module("First journey");e("Start application",function(e,i,n){e.iStartMyApp();n.onTheRedemptionsList.iSeeThisPage()});e("Navigate to ObjectPage",function(e,i,n){i.onTheRedemptionsList.onFilterBar().iExecuteSearch();n.onTheRedemptionsList.onTable().iCheckRows();i.onTheRedemptionsList.onTable().iPressRow(0);n.onTheRedemptionsObjectPage.iSeeThisPage()});e("Teardown",function(e,i,n){e.iTearDownMyApp()})}i.run([n])});
+//# sourceMappingURL=FirstJourney.js.map

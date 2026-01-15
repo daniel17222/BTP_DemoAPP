@@ -1,0 +1,6 @@
+ID;name;email;customerNumber;totalPurchaseValue;totalRewardPoints;totalRedeemedRewardPoints
+88a0353b-ed50-44f8-87e1-ccf48699a2dd;Alice Johnson;alice.johnson@example.com;1200547;9500.75;950.08;49.92
+d616be94-5667-4e86-b726-ad1fd04d3d31;Bob Smith;bob.smith@example.com;1234567;4321.50;432.15;21.85
+4945c5f3-95a2-4234-8fbc-64e08fafb46a;Charlie Brown;charlie.brown@example.com;7654321;6789.20;678.92;67.08
+03d5736d-fe0a-4390-a811-863af9773596;Diana Prince;diana.prince@example.com;2345678;8500.00;850.00;85.00
+c4c27449-1230-4217-b588-35ecf243ff24;Ethan Hunt;ethan.hunt@example.com;3456789;1234.99;123.50;12.49
